@@ -1,0 +1,22 @@
+7
+BTK01
+Batik Tulis Mega Mendung
+20 145000 210000 1
+BTK02
+Batik Parang Rusak Klasik
+18 160000 225000 1
+BTK03
+Batik Kawung Sekar Jagad
+22 130000 185000 1
+BTK04
+Batik Truntum Solo
+15 155000 215000 1
+BTK05
+Batik Pekalongan Jlamprang
+25 110000 155000 1
+BTK06
+Batik Lasem Naga Merah
+14 175000 240000 1
+BTK07
+Batik Madura Sekar Jagad
+16 150000 195000 1
